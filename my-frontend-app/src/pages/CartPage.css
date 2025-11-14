@@ -1,0 +1,117 @@
+.cart-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+    font-family: 'Poppins', sans-serif;
+}
+.cart-empty {
+    text-align: center;
+    padding: 4rem 0;
+}
+.start-shopping-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 12px 24px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+}
+.cart-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.cart-items-list {
+    flex: 3;
+    min-width: 300px;
+}
+.cart-item {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+.cart-item-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 1.5rem;
+    border-radius: 8px;
+}
+.cart-item-details {
+    flex-grow: 1;
+}
+.item-name {
+    font-weight: 600;
+    text-decoration: none;
+    color: #333;
+}
+.item-price {
+    color: #555;
+    margin: 0.5rem 0;
+}
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: fit-content;
+}
+.cart-item-actions button {
+    padding: 5px 12px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 1rem;
+}
+.cart-item-actions span {
+    padding: 0 1rem;
+    font-weight: 500;
+}
+.cart-item-subtotal {
+    min-width: 120px;
+    text-align: right;
+}
+.cart-item-subtotal p {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+.cart-item-remove {
+    background: none;
+    border: none;
+    color: #d32f2f;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+.cart-summary {
+    flex: 1;
+    min-width: 280px;
+    background-color: #f9fafb;
+    padding: 1.5rem;
+    border-radius: 8px;
+    height: fit-content;
+}
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+.total-row {
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-top: 1px solid #ddd;
+    padding-top: 1rem;
+}
+.checkout-button {
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+}
